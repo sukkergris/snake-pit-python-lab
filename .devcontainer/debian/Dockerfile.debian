@@ -7,6 +7,7 @@ ENV USERNAME=container-user \
     PATH="/home/container-user/.local/bin:$PATH"
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
+    bash-completion \
     ca-certificates \
     curl \
     gcc \
@@ -17,6 +18,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     sudo \
     git \
     zsh \
+    zsh-autosuggestions \
+    zsh-syntax-highlighting \
+    less \
     && rm -rf /var/lib/apt/lists/*
 
 ARG USER_UID=1000

@@ -14,6 +14,7 @@ Et lab til at lære og eksperimentere, i en devcontainer (Debian trixie slim, se
 - Når et problem i miljøet er løst, skriv det under "Kendte problemer" nedenfor.
 - Spørg, før du ændrer Dockerfile eller devcontainer-konfiguration, da det kræver rebuild.
 - Commit kun, når jeg beder om det.
+- Når du ændrer devcontainer, editor-opsætning, docs eller notebooks, skal du skrive en linje i `docs/CHANGELOG.md` under "Ikke udgivet". Når jeg committer, får sektionen dagens dato.
 
 ## Kendte problemer i devcontainer
 
