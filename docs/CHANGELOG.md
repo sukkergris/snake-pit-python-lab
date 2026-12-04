@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-file MD024 -->
 # Changelog
 
 Ændringer i dette lab: devcontainer, editor-opsætning, docs og notebooks.
@@ -6,6 +7,8 @@ Nyeste står øverst. "Ikke udgivet" er ændringer, der ikke er committed endnu.
 
 ## [Ikke udgivet]
 
+## 2026-12-04
+
 ### Tilføjet
 
 - Dockerfile: `bash-completion` til Tab-completion i bash.
@@ -13,6 +16,12 @@ Nyeste står øverst. "Ikke udgivet" er ændringer, der ikke er committed endnu.
   fra dotfiles loader dem fra `/usr/share/`. Det kræver et rebuild.
 - Dockerfile: `less` som pager (fx til `git log`).
 - `docs/CHANGELOG.md`.
+
+### Rettet
+
+- `Complete-Python-3-Bootcamp/` var committed som et gitlink (en tom pegepind
+  til et andet repo) i stedet for som filer. Mappens filer er nu en del af repoet.
+- `.gitignore` ignorerer nu `.ipynb_checkpoints/`.
 
 ## 2026-12-03
 

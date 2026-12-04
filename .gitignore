@@ -4,3 +4,4 @@
 __pycache__/
 .aider*
 CLAUDE.local.md
+.ipynb_checkpoints/
