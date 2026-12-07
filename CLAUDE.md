@@ -51,6 +51,14 @@ Linjen bliver nulstillet, hver gang din venv bliver lavet på ny (`uv venv`, ell
   ENV LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8
   ```
 
+### `input()` i en notebook ser ud til at hænge
+
+Cellen kører uden at stoppe (⟳), og der er ingen fejl. Det er ikke en fejl i din devcontainer.
+
+**Årsag:** feltet til `input()` åbner øverst i midten af VS Code-vinduet, ikke i cellen. Hvis du klikker et andet sted, lukker feltet, men cellen bliver ved med at vente.
+
+**Løsning:** Interrupt (■), kør cellen igen og skriv i feltet øverst uden at klikke væk først.
+
 ## Editor
 
 Ruff formaterer Python-filer og notebooks, når du gemmer (se `.vscode/settings.json`). Ruff-extension har sin egen Ruff indbygget.
