@@ -7,6 +7,10 @@ Nyeste står øverst. "Ikke udgivet" er ændringer, der ikke er committed endnu.
 
 ## [Ikke udgivet]
 
+### Tilføjet
+
+- Plan for streams tilføjet i `notebooks/base/streams.ipynb`.
+
 ## 2026-12-04
 
 ### Tilføjet
