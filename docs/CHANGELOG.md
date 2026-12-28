@@ -10,6 +10,7 @@ Nyeste står øverst. "Ikke udgivet" er ændringer, der ikke er committed endnu.
 ### Tilføjet
 
 - Plan for streams tilføjet i `notebooks/base/streams.ipynb`.
+- `docs/python-uv.md`: Python-versioner og `uv`.
 
 ## 2026-12-04
 
